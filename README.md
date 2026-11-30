@@ -44,10 +44,3 @@ Bridging **experimental science and quality assurance (GMP/QC)** with **data-dri
 <!--  **[Data Analytics & BI Portfolio](https://github.com):** End-to-end Power BI dashboards (Star/Snowflake schemas, DAX) and SQL business case studies focused on data cleaning, KPI tracking, and operational insights. -->
 
 ---
-
-### 📈 GitHub Activity
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=BURAYA-GITHUB-ADIN&show_icons=true&title_color=2D5A27&icon_color=8C6239&text_color=333333&bg_color=FAF8F5&border_color=E2DDD5" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BURAYA-GITHUB-ADIN&layout=compact&title_color=2D5A27&text_color=333333&bg_color=FAF8F5&border_color=E2DDD5" alt="Top Languages" height="165" />
-</p>
