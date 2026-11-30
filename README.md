@@ -1,5 +1,5 @@
 <!-- Üst Banner Görseli (İsteğe bağlı: Kendi tasarımın veya sade bir doğa/veri temalı görsel ekleyebilirsin) -->
-<!-- ![Banner](./banner.png) -->
+![Banner](./FurkanBakar_Banner.png)
 
 # Hi there, I'm Furkan Yasin Bakar 👋
 
